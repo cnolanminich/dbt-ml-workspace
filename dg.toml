@@ -1,0 +1,9 @@
+directory_type = "workspace"
+
+[workspace]
+
+[[workspace.projects]]
+path = "projects/dbt_analytics"
+
+[[workspace.projects]]
+path = "projects/ml_pipeline"

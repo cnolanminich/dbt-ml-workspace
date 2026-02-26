@@ -1,0 +1,7 @@
+type: dagster_dbt.DbtProjectComponent
+template_vars_module: .vars
+
+attributes:
+  project: "{{ project_root }}/src/dbt_analytics/dbt"
+  translation:
+    automation_condition: "{{ daily_noon_cron }}"

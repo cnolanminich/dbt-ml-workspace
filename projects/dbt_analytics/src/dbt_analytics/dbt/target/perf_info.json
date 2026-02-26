@@ -1,0 +1,40 @@
+{
+    "path_count": 141,
+    "parsed_path_count": 2,
+    "static_analysis_path_count": 0,
+    "static_analysis_parsed_path_count": 0,
+    "is_partial_parse_enabled": true,
+    "is_static_analysis_enabled": true,
+    "read_files_elapsed": 0.010179000004427508,
+    "load_macros_elapsed": 0.00026116601657122374,
+    "parse_project_elapsed": 0.07508141599828377,
+    "patch_sources_elapsed": 9.08400397747755e-06,
+    "process_manifest_elapsed": 0.00019666700973175466,
+    "load_all_elapsed": 0.1465979999920819,
+    "projects": [
+        {
+            "project_name": "dbt_analytics",
+            "elapsed": 0.07504345898632891,
+            "parsers": [
+                {
+                    "parser": "seed",
+                    "elapsed": 0.07503933299449272,
+                    "parsed_path_count": 2
+                }
+            ],
+            "parsed_path_count": 2
+        },
+        {
+            "project_name": "dbt_duckdb",
+            "elapsed": 0,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt",
+            "elapsed": 0,
+            "parsers": [],
+            "parsed_path_count": 0
+        }
+    ]
+}

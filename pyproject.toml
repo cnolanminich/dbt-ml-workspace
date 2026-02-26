@@ -1,0 +1,16 @@
+[project]
+name = "dbt-ml-workspace"
+version = "0.1.0"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "dagster==1.12.15",
+    "dagster-dg-cli",
+    "dagster-webserver==1.12.15",
+]
+
+[tool.uv.workspace]
+members = ["projects/*"]
+
+[tool.uv.sources]
+dbt-analytics = { workspace = true }
+ml-pipeline = { workspace = true }

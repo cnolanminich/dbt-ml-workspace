@@ -1,0 +1,16 @@
+models:
+  - name: customer_features
+    description: "Feature table joining customers with aggregated order metrics"
+    columns:
+      - name: customer_id
+        description: "Primary key"
+      - name: first_name
+      - name: last_name
+      - name: num_orders
+        description: "Total number of completed orders"
+      - name: avg_order_amount
+        description: "Average order amount"
+      - name: total_spend
+        description: "Total amount spent across all orders"
+      - name: days_as_customer
+        description: "Number of days since signup"

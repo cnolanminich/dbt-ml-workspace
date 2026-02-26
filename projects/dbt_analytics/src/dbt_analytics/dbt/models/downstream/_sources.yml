@@ -1,0 +1,6 @@
+sources:
+  - name: dagster
+    schema: main
+    tables:
+      - name: linear_regression_predictions
+        description: "Predictions from the ML pipeline's linear regression model"

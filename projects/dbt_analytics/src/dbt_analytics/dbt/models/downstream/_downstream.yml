@@ -1,0 +1,10 @@
+models:
+  - name: prediction_summary
+    description: "Summary statistics of ML predictions grouped by customer"
+    columns:
+      - name: customer_id
+      - name: first_name
+      - name: last_name
+      - name: actual_total_spend
+      - name: predicted_total_spend
+      - name: prediction_error
