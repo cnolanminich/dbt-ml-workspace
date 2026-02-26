@@ -7,7 +7,7 @@ dependencies = [
     "duckdb",
     "scikit-learn",
     "pandas",
-    "dagster-dg-cli>=1.12.15",
+    "dagster-dg-cli==1.12.15",
 ]
 
 [dependency-groups]

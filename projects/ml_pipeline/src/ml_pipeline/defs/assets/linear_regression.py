@@ -8,7 +8,10 @@ DUCKDB_PATH = "/tmp/dbt_ml_demo.duckdb"
 
 @dg.asset(
     deps=[dg.AssetKey(["customer_features"])],
-    automation_condition=dg.AutomationCondition.on_cron("* * * * *"),
+    automation_condition=dg.AutomationCondition.on_cron("*/5 * * * *").replace(
+    old=dg.AutomationCondition.all_deps_updated_since_cron("*/5 * * * *"),
+    new=dg.AutomationCondition.all_deps_updated_since_cron("*/10 * * * *"),
+    ),
 )
 def linear_regression_predictions(context: dg.AssetExecutionContext) -> None:
     """Train a linear regression model on customer features and write predictions."""

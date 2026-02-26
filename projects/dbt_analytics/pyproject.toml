@@ -5,7 +5,7 @@ version = "0.1.0"
 dependencies = [
     "dagster",
     "dagster-dbt",
-    "dagster-dg-cli>=1.12.15",
+    "dagster-dg-cli==1.12.15",
     "dbt-duckdb",
 ]
 

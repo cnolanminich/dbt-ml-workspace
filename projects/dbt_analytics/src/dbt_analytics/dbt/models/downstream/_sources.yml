@@ -4,3 +4,7 @@ sources:
     tables:
       - name: linear_regression_predictions
         description: "Predictions from the ML pipeline's linear regression model"
+        config:
+          meta:
+            dagster:
+              asset_key: ["linear_regression_predictions"]
